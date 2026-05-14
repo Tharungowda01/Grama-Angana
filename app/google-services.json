@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "721347606456",
+    "project_id": "gramaangana-fec63",
+    "storage_bucket": "gramaangana-fec63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721347606456:android:d6bfed104b6a56c5e4814d",
+        "android_client_info": {
+          "package_name": "com.example.gramaangana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVHrPySjlnP31O9vVU-orxIXjIfrTh3v8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
